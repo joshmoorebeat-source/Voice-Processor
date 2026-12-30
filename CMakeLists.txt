@@ -31,7 +31,9 @@ juce_add_plugin(VoiceProcessor
 
 target_sources(VoiceProcessor PRIVATE
     Source/PluginProcessor.cpp
-    Source/PluginProcessor.h)
+    Source/PluginProcessor.h
+    Source/PluginEditor.cpp
+    Source/PluginEditor.h)
 
 target_compile_definitions(VoiceProcessor PUBLIC
     JUCE_WEB_BROWSER=0
